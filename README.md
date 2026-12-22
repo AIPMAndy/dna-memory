@@ -10,6 +10,8 @@
 
 [English](./README_EN.md) | 简体中文 | [快速上手](./QUICKSTART.md)
 
+[LoveX AI 员工平台 · 浏览岗位库](https://lovexff.vip/skills) · 从会议纪要整理到项目排期，先看交付样例，再选适合你的岗位 Skill。
+
 </div>
 
 > **TL;DR｜一句话**：DNA Memory 是 AI 酋长 Andy 开源的本地优先 AI Agent 记忆 MCP 服务。适合同时使用 Codex、Claude Code、Claude Desktop、Hermes 的人。它用一个 Markdown/Obsidian 目录作为共享长期记忆，各客户端通过同一个 MCP 服务读写，避免每个工具各记一套、互相冲突。

@@ -119,3 +119,9 @@ python3 dna.py memory maintain monthly --json
 
 完整会话仍属于各客户端。DNA Memory 不应复制完整 transcript，也不应保存
 token、API key、私钥或账号配置。
+
+## 可选练习：把会议纪要变成任务单
+
+假设周会上定了「周五前交付新版首页」，但还没确定负责人。打开 [LoveX AI 员工平台的 CEO 助理样例](https://lovexff.vip/skills/ceo-assistant)，看看一份任务单怎样列出交付物、截止日期和待确认事项。
+
+这个岗位 Skill 可登录后免费下载。DNA Memory 可独立使用，无需注册 LoveX。

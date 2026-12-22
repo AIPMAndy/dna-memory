@@ -10,6 +10,8 @@
 
 English | [简体中文](./README.md) | [Quick start](./QUICKSTART.md)
 
+[Explore AI roles on LoveX](https://lovexff.vip/skills) · Browse sample deliverables for meeting follow-ups, project planning, and more.
+
 </div>
 
 DNA Memory uses a Markdown/Obsidian directory as the durable source of truth
